@@ -1,0 +1,15 @@
+# Build output
+out/
+build/
+dist/
+*.class
+*.jar
+
+# Created by the app on first run
+bikes.csv
+
+# IDE and system files
+.idea/
+*.iml
+nbproject/
+.DS_Store
